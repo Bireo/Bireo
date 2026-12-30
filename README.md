@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Bireo — Local-First Systems &amp; Desktop Engineering" src="./assets/header-light.svg" width="100%">
-</picture>
+<img alt="Bireo — Local-First Systems &amp; Desktop Engineering" src="./assets/hero-banner-dark.png" width="100%" />
 
 Building local-first, hardware-native desktop, mobile, and engineering software in Rust, Python, and native platform APIs. Every tool ships with zero ads, zero telemetry, and performance verified against real hardware benchmarks.
 
